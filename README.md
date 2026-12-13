@@ -5,7 +5,7 @@
 <h1 align="center">PaperScroll</h1>
 
 <p align="center">
-  <b>Scroll arXiv like short videos — a private, self-hosted paper feed for your phone.</b><br>
+  <b>Scroll new papers like short videos — arXiv, bioRxiv and top venues in a private, self-hosted feed for your phone.</b><br>
   One paper per screen · the problem, method and result at a glance · recommendations that learn from you.
 </p>
 
@@ -40,13 +40,13 @@ it runs entirely on your own computer (desktop app for Windows, Linux and macOS)
 (problem / method / result at a glance, venue levels, local recommendations that learn from you).
 
 
-Keeping up with arXiv means skimming hundreds of new titles a day. PaperScroll turns that into a feed you
+Keeping up with arXiv, plus the journals and conferences you follow, means skimming hundreds of new titles a day. PaperScroll turns that into a feed you
 can swipe through on the bus: every card shows the key figure and the three sentences of the abstract that
 state the **problem**, the **method** and the **result**, so you can decide in a few seconds whether a paper
 deserves a closer read. Your likes, saves and skips quietly steer what comes next.
 
 Everything runs on a computer you own. There is no account, no cloud service and no LLM bill: papers come
-straight from arXiv, embeddings are computed locally on the CPU, and the phone talks to your computer over
+straight from arXiv, bioRxiv / medRxiv and OpenAlex, embeddings are computed locally on the CPU, and the phone talks to your computer over
 your Wi-Fi at home and over [Tailscale](https://tailscale.com) (a private network between your own devices) elsewhere.
 
 ## Features
