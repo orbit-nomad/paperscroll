@@ -19,7 +19,7 @@
   <a href="docs/faq.md">常见问题</a>
 </p>
 
-https://github.com/user-attachments/assets/83b980bd-9705-48e1-a686-40216ee145d5
+https://github.com/user-attachments/assets/1144c6fa-7512-4f7b-aa2f-5bb2faa74be7
 
 <p align="center"><sub>▶ 1 分钟产品介绍（英文配音 + 中文字幕）</sub></p>
 
