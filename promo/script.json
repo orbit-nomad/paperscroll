@@ -47,8 +47,8 @@
   {
    "id": "cta",
    "pad": 1.6,
-   "zh": "PaperScroll，受 PaperDance 启发，开源免费。现在就去 GitHub 试试吧。",
-   "en": "PaperScroll. Inspired by PaperDance. Free and open source. Try it today on GitHub."
+   "zh": "PaperScroll，受 PaperDance 启发，免费使用，源码都在 GitHub。现在就去试试吧。",
+   "en": "PaperScroll. Inspired by PaperDance. Free to use, with the source on GitHub. Try it today."
   }
  ],
  "speak": "en",

@@ -24,7 +24,14 @@ async def main():
     scenes = []
     for sc in S["scenes"]:
         mp3 = A / f"vo_{sc['id']}.mp3"
-        await edge_tts.Communicate(sc[S.get("speak", "zh")], S["voice"], rate=S["rate"]).save(str(mp3))
+        for attempt in range(4):   # the service now and then refuses a request after a few in a row
+            try:
+                await edge_tts.Communicate(sc[S.get("speak", "zh")], S["voice"], rate=S["rate"]).save(str(mp3))
+                break
+            except edge_tts.exceptions.NoAudioReceived:
+                if attempt == 3:
+                    raise
+                await asyncio.sleep(3 * (attempt + 1))
         d = duration(mp3)
         length = LEAD + d + sc["pad"]
         scenes.append({"id": sc["id"], "start": round(t, 3), "end": round(t + length, 3), "vo_at": round(t + LEAD, 3),
